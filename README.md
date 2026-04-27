@@ -146,6 +146,6 @@ The notebook is organized into 12 sections:
 
 ## Author
 
-**Md Anwarul Karim**
-Student ID: 2026-1-83-023
+**Md Anwarul Karim** <br>
+MS in DataScience <br>
 East West University
